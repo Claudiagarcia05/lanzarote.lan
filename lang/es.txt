@@ -1,0 +1,57 @@
+hola:hola
+adios:adios
+portfolio:Portfolio
+acercade:Acerca de
+contacto:Contacto
+calendario:Calendario
+titulo:Listado
+titulolist:Listado
+titulocons:Consulta
+tituloalta:Alta
+titulomodi:Modificación
+titulobaja:Baja
+enviar:Enviar
+enviaralta:Alta
+enviarmodi:Modificar
+enviarbaja:Baja
+enviarcons:Consulta
+nick:Nick
+placeholdernick:Pseudónimo
+placeholdernombre:Inserta un nombre...
+placeholderapellidos:Inserta tus apellidos...
+placeholderemail:Inserta un E-mail válido...
+placeholdercalendario_curso:Selecciona el curso...
+password:Contraseña
+nombre:Nombre
+escribe_tu_nombre:Escribe tu nombre...
+apellidos:Apellidos
+escribe_tus_apellidos:Escribe tus apellidos...
+email:E-mail
+valor_obligatorio:Campo obligatorio
+operacion_exito:Operación realizada con éxito
+usuarios:Usuarios
+volver:Volver
+title_usuarios:Gestión de Usuarios
+title_calendario:Gestión de Calendario
+aulas:Aulas
+tutores:Tutores
+profesores:Profesores
+antigüedad:Antigüedad
+antiguedad:Antigüedad
+es_tutor:Es Tutor
+id_curso:Curso de Tutoría
+horario:Horario
+ver_horario:Ver Horario
+ver_alumnos:Ver Alumnos
+placeholderletra:Selecciona la letra...
+placeholdernumero:Ej: 101
+placeholderplanta:Selecciona la planta...
+placeholderid_curso:Selecciona el curso...
+title_aulas:Gestión de Aulas
+title_tutores:Gestión de Tutores
+title_profesores:Gestión de Profesores
+letra:Lateral
+numero:Número de Aula
+planta:Planta
+titulohorario:Horario
+tituloalumnos:Alumnos del Grupo

@@ -1,0 +1,25 @@
+hola:hello
+adios:bye
+calendario:Calendar
+aulas:Classrooms
+tutores:Tutors
+profesores:Teachers
+antigüedad:Seniority
+antiguedad:Seniority
+es_tutor:Is Tutor
+id_curso:Tutoring Course
+horario:Schedule
+ver_horario:View Schedule
+ver_alumnos:View Students
+placeholderletra:Select side...
+placeholdernumero:e.g. 101
+placeholderplanta:Select floor...
+placeholderid_curso:Select course...
+title_aulas:Classroom Management
+title_tutores:Tutor Management
+title_profesores:Teacher Management
+letra:Side
+numero:Classroom Number
+planta:Floor
+titulohorario:Schedule
+tituloalumnos:Group Students
